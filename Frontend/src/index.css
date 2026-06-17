@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  --header-height: 124px;
+  --bg-canvas: #050912;
+  --bg-veil: #0a1626;
+  --surface-soft: rgba(224, 239, 255, 0.08);
+  --surface-elevated: rgba(239, 248, 255, 0.14);
+  --surface-highlight: rgba(255, 255, 255, 0.72);
+  --text-main: #eaf4ff;
+  --text-muted: #a8bcd6;
+  --text-dark: #08203a;
+  --accent: #8be9ff;
+  --accent-alt: #78ffd6;
+  --border: rgba(139, 233, 255, 0.28);
+  --danger: #ff6b98;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --shadow-main: 0 24px 42px rgba(2, 8, 20, 0.48);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--text-main);
+  font-family: 'Space Grotesk', 'Segoe UI', sans-serif;
+  background:
+    radial-gradient(circle at 14% 6%, rgba(129, 191, 255, 0.28) 0%, transparent 28%),
+    radial-gradient(circle at 90% 12%, rgba(120, 255, 214, 0.16) 0%, transparent 32%),
+    radial-gradient(circle at 50% 100%, rgba(255, 255, 255, 0.08) 0%, transparent 36%),
+    linear-gradient(150deg, var(--bg-canvas), var(--bg-veil));
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Orbitron', 'Segoe UI', sans-serif;
+  letter-spacing: 0.02em;
+}
+
+a {
+  color: inherit;
+}
